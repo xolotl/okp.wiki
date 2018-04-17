@@ -1,1 +1,1 @@
-[[User Stories]]
+Perhaps to be a guide to participating in OKP.
